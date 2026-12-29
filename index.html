@@ -146,6 +146,7 @@ h3 { font-size: 27px; line-height: 1.15; font-weight: 760; font-stretch: 112%; }
 .lens { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #04060d; }
 .lens canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; touch-action: pan-y; cursor: crosshair; }
 .caption { margin-top: 10px; font-size: 13px; color: var(--haze); }
+.research h3 { font-size: 21px; margin-bottom: 10px; }
 .research p { color: var(--soft); }
 .research p + p { margin-top: 14px; }
 
@@ -360,7 +361,9 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 13.
           <p class="caption">Move over the street, or drag with a finger, to see what enhancement has to recover. This is a drawn illustration, not output from a model.</p>
         </div>
         <div>
-          <p>My M.Tech thesis is on low-light image enhancement with CNN-Transformer networks, evaluated with PSNR, SSIM and LPIPS.</p>
+          <h3>CovHVI, my M.Tech thesis</h3>
+          <p>Noise-covariance-guided low-light image enhancement in the HVI colour space. CovHVI adds a small module to <a href="https://github.com/Fediory/HVI-CIDNet">HVI-CIDNet</a> (CVPR 2025) that estimates the image&rsquo;s noise covariance, carries it into the HVI colour space and uses it to suppress noise. The module adds 1,593 parameters.</p>
+          <p>Trained and tested on LOL-v1 and LOL-v2, measured with PSNR, SSIM and LPIPS. Supervised by Dr. Navjot Singh at IIIT Allahabad. The code is not public.</p>
           <p>At TCS Research I worked on night-time perception for social robots: student-teacher transformers for enhancement and night-to-day translation, object detection in the dark, and domain adaptation.</p>
         </div>
       </div>
